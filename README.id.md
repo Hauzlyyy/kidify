@@ -87,6 +87,12 @@ erDiagram
 
 Kidify membuat `%LOCALAPPDATA%\Kidify\kidify.db` saat pertama dijalankan. Pilih **Pengaturan → Cadangkan** dan gunakan nama berkas baru. Jaga kerahasiaan cadangan dan CSV. [Skema dan aturan pembayaran](docs/database.md).
 
+### Membaca ekspor pembayaran
+
+Saat mengimpor CSV, pilih titik koma sebagai pemisah. Atur nomor telepon dan kode seperti **NIS** sebagai teks agar angka nol di awal tetap terbaca.
+
+Misalnya, siswa mencicil tagihan Rp150.000 sebanyak dua kali, yaitu Rp50.000 dan Rp25.000. Jumlahkan kolom **Nominal** untuk mendapatkan penerimaan Rp75.000. Kedua baris menampilkan **Sisa kini** yang sama, yaitu Rp75.000. Hitung sisa itu sekali per **ID daftar**, termasuk saat memakai filter tanggal. Pendaftaran tanpa pembayaran belum muncul di CSV ini. Lihat [contoh perhitungan](docs/database.md#ledger).
+
 ## Pengujian
 
 ```powershell
