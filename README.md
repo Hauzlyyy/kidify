@@ -87,6 +87,12 @@ erDiagram
 
 Kidify creates `%LOCALAPPDATA%\Kidify\kidify.db` on first launch. Use **Pengaturan → Cadangkan** and choose a new filename. Keep backups and CSV files private. [Schema and payment rules](docs/database.md).
 
+### Reading a payment export
+
+Import the CSV with a semicolon delimiter. Set phone numbers and identifiers such as **NIS** to text to keep leading zeros.
+
+For a Rp150,000 enrollment, payments of Rp50,000 and Rp25,000 produce two rows. Sum **Nominal** to get Rp75,000 in receipts. Both rows show the same **Sisa kini** of Rp75,000. Count this balance once per **ID daftar**, even when filtering by date. Enrollments with no payments have no rows in this export. See the [ledger example](docs/database.md#ledger).
+
 ## Testing
 
 ```powershell
